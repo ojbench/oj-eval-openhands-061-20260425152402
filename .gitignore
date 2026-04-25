@@ -1,0 +1,11 @@
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+test
+code
+*.o
+*.out
+.vscode/
+.idea/
+*.swp
+*~
